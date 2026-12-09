@@ -113,8 +113,6 @@ plugins:
     enabled: false
     order: 92
     options: {}
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
   - source: "@quartz-community/unlisted-pages"
     enabled: true
     options: {}
