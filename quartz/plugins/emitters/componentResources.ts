@@ -25,6 +25,7 @@ import {
 import { Features, transform } from "lightningcss"
 import { transform as transpile } from "esbuild"
 import { write } from "./helpers"
+import { componentStylesheet } from "../../util/componentCss"
 
 /**
  * Content hash for cache-busting file names (`postscript-<hash>.js`). Not a password or security
@@ -39,6 +40,8 @@ type ComponentResources = {
   beforeDOMLoaded: string[]
   afterDOMLoaded: string[]
   componentCssStrings: Set<string>
+  /** Component CSS → the component that brought it, to name it in warnings. */
+  cssOwners: Map<string, string>
 }
 
 const scriptBundleCache = new Map<string, Promise<string>>()
@@ -63,9 +66,13 @@ function getComponentResources(ctx: BuildCtx): ComponentResources {
     afterDOMLoaded: new Set<string>(),
   }
 
+  const cssOwners = new Map<string, string>()
   for (const component of allComponents) {
     const { css, beforeDOMLoaded, afterDOMLoaded } = component
-    for (const c of normalizeResource(css)) componentResources.css.add(c)
+    for (const c of normalizeResource(css)) {
+      componentResources.css.add(c)
+      if (!cssOwners.has(c)) cssOwners.set(c, component.displayName ?? component.name ?? "")
+    }
     for (const b of normalizeResource(beforeDOMLoaded)) componentResources.beforeDOMLoaded.add(b)
     for (const a of normalizeResource(afterDOMLoaded)) componentResources.afterDOMLoaded.add(a)
   }
@@ -75,6 +82,7 @@ function getComponentResources(ctx: BuildCtx): ComponentResources {
     beforeDOMLoaded: [...componentResources.beforeDOMLoaded],
     afterDOMLoaded: [...componentResources.afterDOMLoaded],
     componentCssStrings: new Set(componentResources.css),
+    cssOwners,
   }
 }
 
@@ -213,15 +221,12 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
     `)
   } else if (analytics?.provider === "tinylytics") {
     componentResources.afterDOMLoaded.push(`
+      // Counts the first page when it loads and each later page itself (it watches
+      // history.pushState and Back/Forward), so no nav listener here.
       const tinylyticsScript = document.createElement('script');
-      tinylyticsScript.src = 'https://tinylytics.app/embed/' + encodeURIComponent(${js(analytics.siteId)}) + '.js?spa';
+      tinylyticsScript.src = 'https://tinylytics.app/js/script.js';
+      tinylyticsScript.setAttribute('data-site', ${js(analytics.siteId)});
       tinylyticsScript.defer = true;
-      tinylyticsScript.onload = () => {
-        window.tinylytics.triggerUpdate();
-        document.addEventListener('nav', () => {
-          window.tinylytics.triggerUpdate();
-        });
-      };
 
       document.head.appendChild(tinylyticsScript);
     `)
@@ -243,15 +248,15 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
     componentResources.afterDOMLoaded.push(`
       const _paq = window._paq = window._paq || [];
 
-      // Track SPA navigation
+      // Every page view, the first one included: both routers dispatch a nav when the page
+      // loads, so a trackPageView here as well counted the first page twice.
       // https://developer.matomo.org/guides/spa-tracking
       document.addEventListener("nav", () => {
-        _paq.push(['setCustomUrl', location.pathname]);
+        _paq.push(['setCustomUrl', location.href]);
         _paq.push(['setDocumentTitle', document.title]);
         _paq.push(['trackPageView']);
       });
 
-      _paq.push(['trackPageView']);
       _paq.push(['enableLinkTracking']);
       (function() {
         const u = "//" + ${js(analytics.host)} + "/";
@@ -320,8 +325,10 @@ export const ComponentResources: QuartzEmitterPlugin = () => {
       // component specific scripts and styles
       const componentResources = getComponentResources(ctx)
       let googleFontsStyleSheet = ""
-      if (cfg.theme.fontOrigin === "local") {
-        // let the user do it themselves in css
+      // the Fonts plugin (configuration.fonts, on by default) loads the fonts itself
+      const fontsPluginOn = ctx.cfg.plugins.emitters.some((e) => e.name === "Fonts")
+      if (cfg.theme.fontOrigin === "local" || fontsPluginOn) {
+        // nothing to load here: the user provides the fonts in css, or the Fonts plugin loads them
       } else if (cfg.theme.fontOrigin === "googleFonts" && !cfg.theme.cdnCaching) {
         // when cdnCaching is true, we link to google fonts in Head.tsx
         const theme = ctx.cfg.configuration.theme
@@ -444,23 +451,22 @@ export const ComponentResources: QuartzEmitterPlugin = () => {
         include: Features.MediaQueries,
       }).code.toString()
 
+      // All component styles go into one stylesheet, in their order, in one
+      // `quartz-base` layer: a file per component meant ~20 render-blocking
+      // requests per page, many for a few hundred bytes.
       const cssStringToFilename = new Map<string, string>()
-      for (const cssString of componentResources.componentCssStrings) {
-        if (cssStringToFilename.has(cssString)) continue
-
-        const wrapped = `@layer quartz-base {\n${cssString}\n}`
-        const minified = transform({
-          filename: "component.css",
-          code: Buffer.from(wrapped),
-          minify: true,
-          targets: lightningTargets,
-          include: Features.MediaQueries,
-        }).code.toString()
+      const componentCss = [...componentResources.componentCssStrings]
+      if (componentCss.length > 0) {
+        const minified = componentStylesheet(
+          componentCss,
+          (c) => componentResources.cssOwners.get(c),
+          lightningTargets,
+        )
 
         const hash = hashContent(minified)
         const slug = `component-${hash}`
         const filename = `${slug}.css`
-        cssStringToFilename.set(cssString, filename)
+        for (const cssString of componentCss) cssStringToFilename.set(cssString, filename)
 
         yield write({
           ctx,
