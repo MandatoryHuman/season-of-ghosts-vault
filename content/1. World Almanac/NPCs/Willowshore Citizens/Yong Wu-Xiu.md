@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Yong Wu-Xiu.md
-created: 2026-11-21T13:56:44.759Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Yong Wu-Xiu
+created: 2026-12-09T12:36:20.209Z
 modified: 2026-09-26T16:03:09.096Z
 published: 2026-09-26T16:03:09.096Z
 tags:
@@ -17,26 +17,24 @@ level:
 npc_image:
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/Eternal Blaze Ironworks.md|Eternal Blaze Ironworks]]
 > **Ancestry:** [[1. World Almanac/Creatures/Kitsune.md|Kitsune]]
 > **Profession:** Blacksmith
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 (Image)
 
 ## Bio
-
 Blacksmith and owner of the [[Eternal Blaze Ironworks]].
 
 ## Relationship to Party
-
 - **Attitude:** Neutral
 - **Favours Owed:** None
 
 ## Notes
-
--
+- 

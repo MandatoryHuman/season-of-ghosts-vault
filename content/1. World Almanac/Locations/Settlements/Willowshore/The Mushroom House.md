@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Mushroom House.md
-created: 2026-11-21T13:56:44.699Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Mushroom House
+created: 2026-12-09T12:36:20.180Z
 modified: 2026-09-26T16:03:09.082Z
 published: 2026-09-26T16:03:09.082Z
 tags:
@@ -25,14 +25,11 @@ marker:
 > **Type:** Black Market
 
 ## Description
-
 This remote brick farmhouse smells of decay and manure. Everyone knows that mushrooms aren’t the only things growing in the farmhouse, though. For the right price, the Mushroom House can grow almost anything. [[Luda Bama]], a spry, elderly halfling woman, is the head of this illicit market, which she runs with the explicit permission of [[Hu Ban-niang|Granny Hu]]
 
 ## Goods, Services & Rumours
-
 - Adventuring gear, drugs, poisons, tattoos
 
 ## Associated NPCs
-
 - [[Luda Bama]]
 - [[Hu Ban-niang]]

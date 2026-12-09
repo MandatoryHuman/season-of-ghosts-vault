@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /3. Other Notes/Amaya's Thralls/List of Thralls.md
-created: 2026-11-21T12:52:22.245Z
+permalink: /3. Other Notes/Amaya's Thralls/List of Thralls
+created: 2026-12-09T12:36:00.951Z
 modified: 2026-09-28T13:23:36.017Z
 published: 2026-09-28T13:23:36.017Z
 aliases: []

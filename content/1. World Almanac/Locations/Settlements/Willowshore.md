@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore.md
-created: 2026-11-21T13:56:44.643Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore
+created: 2026-12-09T12:36:20.185Z
 modified: 2026-09-26T16:33:31.799Z
 published: 2026-09-26T16:33:31.799Z
 tags:
@@ -47,8 +47,7 @@ views:
 
 # Locations in Willowshore
 
-### Businesses
-
+### Businesses 
 | Location                                                                                                                   | Type         | Owner/Manager                                                                                      |
 | -------------------------------------------------------------------------------------------------------------------------- | ------------ | -------------------------------------------------------------------------------------------------- |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Eternal Blaze Ironworks.md\|Eternal Blaze Ironworks]]                 | Ironworks    | [[1. World Almanac/NPCs/Willowshore Citizens/Yong Wu-Xiu.md\|Yong Wu-Xiu]]                         |
@@ -68,20 +67,20 @@ views:
 | [[1. World Almanac/Locations/Settlements/Willowshore/Willowshore Dock.md\|Willowshore Dock]]                               | Dock         | [[1. World Almanac/NPCs/Willowshore Citizens/Rajul Samudra.md\|Rajul Samudra]]                     |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Willowshore Stables.md\|Willowshore Stables]]                         | Stable       | [[1. World Almanac/NPCs/Willowshore Citizens/Kum Soon-chong.md\|Kum Soon-chong]]                   |
 
-### Temples & Shrines
 
+### Temples & Shrines
 | Location                                                                                                 | Type      | Caretaker/Priest                                                                   |
 | -------------------------------------------------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------- |
-| [[1. World Almanac/Locations/Settlements/Willowshore/Abadar Shrine.md\|Abadar Shrine]]                   | Shrine    | -                                                                                 |
-| [[1. World Almanac/Locations/Settlements/Willowshore/Bones of the Forgotten.md\|Bones of the Forgotten]] | Cemetery  | -                                                                                 |
+| [[1. World Almanac/Locations/Settlements/Willowshore/Abadar Shrine.md\|Abadar Shrine]]                   | Shrine    | \-                                                                                 |
+| [[1. World Almanac/Locations/Settlements/Willowshore/Bones of the Forgotten.md\|Bones of the Forgotten]] | Cemetery  | \-                                                                                 |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Graveside Manners.md\|Graveside Manners]]           | Cemetery  | [[1. World Almanac/NPCs/Willowshore Citizens/You So-Jin.md\|You So-Jin]]           |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Lady of Souls.md\|Lady of Souls]]                   | Church    | [[1. World Almanac/NPCs/Willowshore Citizens/Elizeth Candora.md\|Elizeth Candora]] |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Nine Ear Shrine.md\|Nine Ear Shrine]]               | Shrine    | [[1. World Almanac/NPCs/Willowshore Citizens/Ba-Ming Ouh.md\|Ba-Ming Ouh]]         |
-| [[1. World Almanac/Locations/Tan Sugi Monastery.md\|Tan Sugi Monastery]]                                 | Monastery | -                                                                                 |
-| [[1. World Almanac/Locations/Settlements/Willowshore/The Great Willow.md\|The Great Willow]]             | Landmark  | -                                                                                 |
+| [[1. World Almanac/Locations/Tan Sugi Monastery.md\|Tan Sugi Monastery]]                                 | Monastery | \-                                                                                 |
+| [[1. World Almanac/Locations/Settlements/Willowshore/The Great Willow.md\|The Great Willow]]             | Landmark  | \-                                                                                 |
+
 
 ### Homes
-
 | Location                                                                                                       | Owner                                                                       |
 | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Amaya's House.md\|Amaya's House]]                         | [[1. World Almanac/PCs/Otonashi Amaya.md\|Otonashi Amaya]]                  |
@@ -90,6 +89,7 @@ views:
 | [[1. World Almanac/Locations/Settlements/Willowshore/Otonashi Estate.md\|Otonashi Estate]]                     | [[Otonashi Kairi]] & [[Otonashi Nagi]]                                      |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Shinobura Jinmada's House.md\|Shinobura Jinmada's House]] | [[1. World Almanac/PCs/Shinobura Jinmada.md\|Shinobura Jinmada]]            |
 | [[1. World Almanac/Locations/Settlements/Willowshore/Silvermist Lodges.md\|Silvermist Lodges]]                 | Elves descended from the original inhabitants                               |
+
 
 ---
 

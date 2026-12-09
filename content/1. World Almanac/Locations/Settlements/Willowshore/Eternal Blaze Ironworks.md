@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Eternal Blaze Ironworks.md
-created: 2026-11-21T13:56:44.657Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Eternal Blaze Ironworks
+created: 2026-12-09T12:36:20.159Z
 modified: 2026-09-26T16:03:09.070Z
 published: 2026-09-26T16:03:09.070Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Ironworks
 
 ## Description
-
 In the days of the monastery’s construction, the Eternal Blaze Ironworks was responsible for creating metal items from cookware, woodworking tools, and small metal parts, such as hinges, locks, and keys for chests. Yong Wu-Xiu (female kitsune blacksmith) inherited the business from her father about a decade ago.
 
 ## Goods, Services & Rumours
-
 - Sells metalworks and adventuring gear, as well as metal armour, weapons and shield
 
 ## Associated NPCs
-
 - [[Yong Wu-Xiu]]

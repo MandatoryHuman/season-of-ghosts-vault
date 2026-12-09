@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Shinobura Jinmada's House.md
-created: 2026-11-21T13:56:44.684Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Shinobura Jinmada's House
+created: 2026-12-09T12:36:20.173Z
 modified: 2026-09-26T16:03:09.078Z
 published: 2026-09-26T16:03:09.078Z
 tags:
@@ -24,14 +24,11 @@ marker:
 > **Type:** Residential
 
 ## Description
-
 The Shinobura family household, and current residence of Jinmada.
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
 - [[Shinobura Jinmada]]
 - [[Shinobura Mamoru]]

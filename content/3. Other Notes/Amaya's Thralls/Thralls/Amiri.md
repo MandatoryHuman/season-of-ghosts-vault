@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /3. Other Notes/Amaya's Thralls/Thralls/Amiri.md
-created: 2026-11-21T12:52:22.248Z
+permalink: /3. Other Notes/Amaya's Thralls/Thralls/Amiri
+created: 2026-12-09T12:36:00.955Z
 modified: 2026-11-21T12:42:48.982Z
 published: 2026-11-21T12:42:48.982Z
 aliases: []

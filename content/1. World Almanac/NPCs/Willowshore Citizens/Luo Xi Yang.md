@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Luo Xi Yang.md
-created: 2026-11-21T13:56:44.745Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Luo Xi Yang
+created: 2026-12-09T12:36:20.202Z
 modified: 2026-09-26T16:03:09.091Z
 published: 2026-09-26T16:03:09.091Z
 tags:
@@ -17,19 +17,19 @@ level:
 npc_image: "[[Luo Xi Yang.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/Luo and Laws.md|Luo and Laws]]
 > **Ancestry:** [[1. World Almanac/Creatures/Human.md|Human]]
 > **Profession:** Lawyer
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Luo Xi Yang.webp]]
 
 ## Bio
-
 A local lawyer who earns a living making sense of the web of contradictory legal code left in the wake of the [[Lung Wa]] empire.
 
 Promised by the [[Lumber Lords]] who invited her here that rural life would be less stressful, Xi Yang arrived with only the essential 10-volume Imperial Compendium. Quickly, the lawyer discovered that Willowshore’s legal issues were as complicated, if not more so, than what she’d previously encountered in the city of Sze, and thus her library grew to a size that doubled the one in her former home.

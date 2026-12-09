@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Imperial Barracks.md
-created: 2026-11-21T13:56:44.664Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Imperial Barracks
+created: 2026-12-09T12:36:20.162Z
 modified: 2026-09-26T16:03:09.072Z
 published: 2026-09-26T16:03:09.072Z
 tags:
@@ -23,13 +23,10 @@ marker:
 > **Type:** barracks
 
 ## Description
-
 The Imperial Barracks, as established by the [[Lung Wa]], run by [[Zheng Peng]].
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
--
+- 

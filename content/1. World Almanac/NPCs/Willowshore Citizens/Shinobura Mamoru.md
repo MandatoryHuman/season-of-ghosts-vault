@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Shinobura Mamoru.md
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Shinobura Mamoru
 aliases:
   - Mamoru
-created: 2026-11-21T13:56:44.758Z
+created: 2026-12-09T12:36:20.209Z
 modified: 2026-10-31T12:09:42.789Z
 published: 2026-10-31T12:09:42.789Z
 tags:
@@ -22,22 +22,18 @@ npc_image:
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore.md|Willowshore]]
 > **Ancestry:** [[1. World Almanac/Creatures/Kitsune.md|Kitsune]]
-> **Profession:**
-> **Faction:**
+> **Profession:** 
+> **Faction:** 
 
 ## Appearance
-
 (Image)
 
 ## Bio
-
 Brother of [[Shinobura Jinmada]], and shunned by much of [[Willowshore]].
 
 ## Relationship to Party
-
 - **Attitude:** Neutral
 - **Favours Owed:** None
 
 ## Notes
-
--
+- 

@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /1. World Almanac/Factions/Lung Wa.md
+permalink: /1. World Almanac/Factions/Lung Wa
 aliases:
   - The Lung Wa Empire
-created: 2026-11-21T13:56:44.618Z
+created: 2026-12-09T12:36:20.145Z
 modified: 2026-09-21T11:46:40.784Z
 published: 2026-09-21T11:46:40.784Z
 tags:
@@ -12,6 +12,7 @@ leader: Various emperors
 alignment:
 factiontype: Empire
 ---
+
 
 > [!info]+ Faction Details
 > **Type:** Empire

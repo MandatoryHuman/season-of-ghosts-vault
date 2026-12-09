@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Anjal.md
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Anjal
 aliases:
   - Anjal of Thulsadus
-created: 2026-11-21T13:56:44.719Z
+created: 2026-12-09T12:36:20.190Z
 modified: 2026-09-26T16:03:09.085Z
 published: 2026-09-26T16:03:09.085Z
 tags:
@@ -18,19 +18,19 @@ level:
 npc_image:
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Dead
-> **Location:**
+> **Location:** 
 > **Ancestry:** [[1. World Almanac/Creatures/Nagaji.md|Nagaji]]
 > **Profession:** Wizard
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 (Image)
 
 ## Bio
-
 The previous owner of [[Mother's Coil]]. Anjal of Thulsadus arrived in Willowshore 15 years ago and found the climate benificial for his dryscale, so he bought a plot of land a conjured a tower upon it.
 
 Anjal passed just last year, leaving Mother's Coil to his sole apprentice and adoptive child [[Igawa Jubei]].

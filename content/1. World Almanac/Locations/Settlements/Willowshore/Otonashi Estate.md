@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Otonashi Estate.md
-created: 2026-11-21T13:56:44.680Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Otonashi Estate
+created: 2026-12-09T12:36:20.170Z
 modified: 2026-10-26T00:03:58.581Z
 published: 2026-10-26T00:03:58.581Z
 tags:

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /3. Other Notes/Amaya's Thralls/Thralls/Asagi.md
-created: 2026-11-21T12:52:22.249Z
+permalink: /3. Other Notes/Amaya's Thralls/Thralls/Asagi
+created: 2026-12-09T12:36:00.957Z
 modified: 2026-09-26T16:03:09.102Z
 published: 2026-09-26T16:03:09.102Z
 aliases: []

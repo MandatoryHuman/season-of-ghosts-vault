@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Creatures/Jorogumo.md
-created: 2026-11-21T12:52:22.051Z
+permalink: /1. World Almanac/Creatures/Jorogumo
+created: 2026-12-09T12:36:00.751Z
 modified: 2026-09-21T11:46:40.768Z
 published: 2026-09-21T11:46:40.768Z
 tags:
@@ -10,7 +10,7 @@ tags:
 aliases: []
 ---
 
-The Jorogumo are a race of part-humanoid, part-spider creatures who live mainly underground.
+The Jorogumo are a race of part-humanoid, part-spider creatures who live mainly underground. 
 
 ![[z_assets/Creatures/Ancestries/Jorogumo.webp]]
 

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kazuma Oono.md
-created: 2026-11-21T13:56:44.737Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kazuma Oono
+created: 2026-12-09T12:36:20.198Z
 modified: 2026-09-26T16:03:09.089Z
 published: 2026-09-26T16:03:09.089Z
 tags:
@@ -17,19 +17,19 @@ level:
 npc_image: "[[Kazuma Oono.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/Downtown Willowshore.md|Downtown Willowshore]]
 > **Ancestry:** [[1. World Almanac/Creatures/Kitsune.md|Kitsune]]
 > **Profession:** Director
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Kazuma Oono.webp|400]]
 
 ## Bio
-
 Owner and director of the Seven-Coloured Songbird theatre.
 
 ## Relationship to Party

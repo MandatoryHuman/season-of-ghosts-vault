@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /z_templates/Region Template.md
-created: 2026-11-21T13:56:45.089Z
+permalink: /z_templates/Region Template
+created: 2026-12-09T12:36:20.376Z
 modified: 2026-09-21T11:46:40.768Z
 published: 2026-09-21T11:46:40.768Z
 tags:
@@ -12,15 +12,14 @@ dangerlevel: <% await tp.system.prompt("Estimated danger level? (e.g., Low, Extr
 ---
 
 > [!info]+ Regional Data
-> **Broader Region:**
+> **Broader Region:** 
 > **Danger:** <% await tp.system.prompt("Estimated danger level? (e.g., Low, Extreme, Unknown)") %>
 
 ## Geography & Weather
 
-## Known Encounters & Hazards
 
--
+## Known Encounters & Hazards
+- 
 
 ## Points of Interest
-
--
+- 

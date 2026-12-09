@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Creatures/Dokkaebi.md
-created: 2026-11-21T12:52:22.045Z
+permalink: /1. World Almanac/Creatures/Dokkaebi
+created: 2026-12-09T12:36:00.744Z
 modified: 2026-09-21T11:46:40.768Z
 published: 2026-09-21T11:46:40.768Z
 tags:
@@ -10,7 +10,7 @@ tags:
 aliases: []
 ---
 
-The dokkaebi goblins native to Tian Xia, found especially in Hwanggot, are an idiosyncratic people as strange as the creatures of old ghost stories, yet simultaneously so common you could buy dinner from one. Dokkaebi have an intrinsic affinity for illusion-based magic, but use most of their talents to prank others.
+The dokkaebi goblins native to Tian Xia, found especially in Hwanggot, are an idiosyncratic people as strange as the creatures of old ghost stories, yet simultaneously so common you could buy dinner from one. Dokkaebi have an intrinsic affinity for illusion-based magic, but use most of their talents to prank others. 
 
 ![[z_assets/Creatures/Ancestries/Dokkaebi.webp|400]]
 

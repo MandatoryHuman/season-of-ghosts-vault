@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kum Soon-chong.md
-created: 2026-11-21T13:56:44.742Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kum Soon-chong
+created: 2026-12-09T12:36:20.200Z
 modified: 2026-09-26T16:03:09.090Z
 published: 2026-09-26T16:03:09.090Z
 tags:
@@ -22,14 +22,13 @@ npc_image: "[[Kum Soon-chong.webp]]"
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/Willowshore Stables.md|Willowshore Stables]]
 > **Ancestry:** [[1. World Almanac/Creatures/Human.md|Human]]
 > **Profession:** Veterinarian
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Kum Soon-chong.webp|400]]
 
 ## Bio
-
 A vet and owner of the [[Willowshore Stables]] along with his teenage son [[Kum Meng-sung]].
 
 ## Relationship to Party
@@ -38,5 +37,4 @@ A vet and owner of the [[Willowshore Stables]] along with his teenage son [[Kum 
 - **Favours Owed:** None
 
 ## Notes
-
--
+- 

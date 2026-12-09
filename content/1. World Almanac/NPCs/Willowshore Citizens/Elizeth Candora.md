@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Elizeth Candora.md
-created: 2026-11-21T13:56:44.727Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Elizeth Candora
+created: 2026-12-09T12:36:20.194Z
 modified: 2026-09-26T16:03:09.087Z
 published: 2026-09-26T16:03:09.087Z
 tags:
@@ -18,19 +18,19 @@ level:
 npc_image: "[[Elizeth Candora.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/Lady of Souls.md|Lady of Souls]]
 > **Ancestry:** [[1. World Almanac/Creatures/Human.md|Human]],Taldan
 > **Profession:** Cleric
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Elizeth Candora.webp]]
 
 ## Bio
-
 A second generation Taldan from Goka, Elizeth is a priestess at the [[Lady of Souls]], a cathedral devoted to [Pharasma](https://pathfinderwiki.com/wiki/Pharasma) built when [[Lung Wa]] first took interest in the area as a way to prevent an undead uprising.
 
 When she was a child living in Goka, Elizeth once visited [[Willowshore]] and the [[Tan Sugi Monastery]]. She took the position in Willowshore as a chance to help restore the village to place she recalls from that visit, seeing the opportunity as fate arranged by Pharasma's hand.

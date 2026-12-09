@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /z_templates/Building Template.md
-created: 2026-11-21T13:56:45.078Z
+permalink: /z_templates/Building Template
+created: 2026-12-09T12:36:20.370Z
 modified: 2026-09-26T16:03:09.123Z
 published: 2026-09-26T16:03:09.123Z
 tags:
@@ -13,16 +13,15 @@ building_type: <% await tp.system.prompt("What kind of building? (e.g., Tavern, 
 ---
 
 > [!info]+ Establishment Details
-> **Settlement:**
-> **Owner:**
+> **Settlement:** 
+> **Owner:** 
 > **Type:** <% await tp.system.prompt("What kind of building? (e.g., Tavern, Smithy, Residence)") %>
 
 ## Description
 
-## Goods, Services & Rumours
 
--
+## Goods, Services & Rumours
+- 
 
 ## Associated NPCs
-
--
+- 

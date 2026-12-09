@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Mountain Summit Grass.md
-created: 2026-11-21T13:56:44.749Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Mountain Summit Grass
+created: 2026-12-09T12:36:20.204Z
 modified: 2026-09-26T16:03:09.092Z
 published: 2026-09-26T16:03:09.092Z
 tags:
@@ -17,26 +17,24 @@ level:
 npc_image: "[[Mountain Summit Grass.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/The Leshy's Saloon.md|The Leshy's Saloon]]
 > **Ancestry:** [[1. World Almanac/Creatures/Leshy.md|Leshy]]
 > **Profession:** Teamaker
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Mountain Summit Grass.webp|400]]
 
 ## Bio
-
 Proprietor of [[The Leshy's Saloon]], where they focus on crafting bespoke blends of tea for customers, as well as the leader of the leshy population within [[Willowshore]].
 
 ## Relationship to Party
-
 - **Attitude:** Neutral
 - **Favours Owed:** None
 
 ## Notes
-
--
+- 

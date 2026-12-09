@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /z_templates/Faction Template.md
-created: 2026-11-21T13:56:45.080Z
+permalink: /z_templates/Faction Template
+created: 2026-12-09T12:36:20.371Z
 modified: 2026-09-21T11:46:40.787Z
 published: 2026-09-21T11:46:40.787Z
 tags:
@@ -13,15 +13,15 @@ factiontype:
 ---
 
 > [!info]+ Faction Details
-> **Type:**
-> **Leader:**
+> **Type:** 
+> **Leader:** 
 
 ## Details
 
 ## Goals & Motivations
 
-## Standing with Party
 
+## Standing with Party
 - **Current Reputation:** Neutral
 - **Favours Owed:** None
 

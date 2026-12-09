@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Silvermist Lodges.md
-created: 2026-11-21T13:56:44.686Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Silvermist Lodges
+created: 2026-12-09T12:36:20.173Z
 modified: 2026-09-26T16:03:09.079Z
 published: 2026-09-26T16:03:09.079Z
 tags:
@@ -28,13 +28,10 @@ marker:
 > **Type:** Residential
 
 ## Description
-
 The Silvermist Lodges are split between two small compounds in the woods south of town. At each location, the lodges’ woodwork conforms to the grain of the wood, giving the buildings an organic look associated with elven architecture. In the days when Willowshore first tried to become self-sufficient, eight elven adventurers came and took up an offer to settle in the village, seeing the request as a short-term contract given their life spans. Though none of these original eight elves live in Willowshore anymore, they left many offspring and descendants behind.
 
 ## Goods, Services & Rumours
-
 - Trade for animal parts and snare supplies
 
 ## Associated NPCs
-
--
+- 

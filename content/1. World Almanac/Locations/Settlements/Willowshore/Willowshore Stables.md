@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Willowshore Stables.md
-created: 2026-11-21T13:56:44.707Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Willowshore Stables
+created: 2026-12-09T12:36:20.183Z
 modified: 2026-09-26T16:03:09.084Z
 published: 2026-09-26T16:03:09.084Z
 tags:
@@ -25,14 +25,11 @@ marker:
 > **Type:** Stable
 
 ## Description
-
 Willowshore Stables is the town’s veterinary facility for household animals, pets, and livestock. Incidentally, Willowshore Stables’ use of livestock as beasts of burden influenced the village’s food culture, causing many households to avoid the consumption of beef. The owner, [[Kum Soon-chong]], and his teenage son, [[Kum Meng-sung]], are well-known for their affable attitudes and compassion for all kinds of animals.
 
 ## Goods, Services & Rumours
-
 - Rents out animals, as well as selling barding, saddle bags, and land vehicles
 
 ## Associated NPCs
-
 - [[Kum Soon-chong]]
 - [[Kum Meng-sung]]

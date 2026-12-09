@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kim Gu-won.md
-created: 2026-11-21T13:56:44.739Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Kim Gu-won
+created: 2026-12-09T12:36:20.199Z
 modified: 2026-09-26T16:03:09.090Z
 published: 2026-09-26T16:03:09.090Z
 tags:
@@ -17,19 +17,19 @@ level:
 npc_image: "[[Kim Gu-won.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore/The Ceiba-Duyue Exchange.md|The Ceiba-Duyue Exchange]]
 > **Ancestry:** [[1. World Almanac/Creatures/Human.md|Human]]
 > **Profession:** Cleric
-> **Faction:**
+> **Faction:** 
 
 ## Appearance
 
 ![[z_assets/NPCs/Kim Gu-won.webp|400]]
 
 ## Bio
-
 Manager of [[The Ceiba-Duyue Exchange]]. Kim took the position under pressure from [[Hu Ban-niang]], knowing that she had more than enough dirt on him to force the issue.
 
 ## Relationship to Party

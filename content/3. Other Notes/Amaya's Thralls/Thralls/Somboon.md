@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /3. Other Notes/Amaya's Thralls/Thralls/Somboon.md
-created: 2026-11-21T12:52:22.260Z
+permalink: /3. Other Notes/Amaya's Thralls/Thralls/Somboon
+created: 2026-12-09T12:36:00.968Z
 modified: 2026-09-26T16:03:09.105Z
 published: 2026-09-26T16:03:09.105Z
 aliases: []

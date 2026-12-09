@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Treesparrow's Rest.md
-created: 2026-11-21T13:56:44.702Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Treesparrow's Rest
+created: 2026-12-09T12:36:20.181Z
 modified: 2026-09-26T16:03:09.083Z
 published: 2026-09-26T16:03:09.083Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Shop
 
 ## Description
-
 A family owned grocer, and one of [[Willowshore]]'s busiest stores.
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
 - [[Nadoya Sanmi]]

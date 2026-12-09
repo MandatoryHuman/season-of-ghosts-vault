@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Happy Kappa.md
-created: 2026-11-21T13:56:44.696Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Happy Kappa
+created: 2026-12-09T12:36:20.178Z
 modified: 2026-09-26T16:03:09.081Z
 published: 2026-09-26T16:03:09.081Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Bathhouse
 
 ## Description
-
 The town's only bathhouse, ran by [[De-Ge Hua]], who is obsessed with cleanliness.
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
 - [[De-Ge Hua]]

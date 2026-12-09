@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Seven-Coloured Songbird Theatre.md
-created: 2026-11-21T13:56:44.683Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Seven-Coloured Songbird Theatre
+created: 2026-12-09T12:36:20.172Z
 modified: 2026-09-26T16:03:09.078Z
 published: 2026-09-26T16:03:09.078Z
 tags:
@@ -24,13 +24,10 @@ marker:
 > **Type:** Theatre
 
 ## Description
-
 This open air theatre stands to the North of the [[Downtown Willowshore]] crossroads and holds weekly [Shu Opera](https://en.wikipedia.org/wiki/Sichuan_opera) performances.
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
--
+- 

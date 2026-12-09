@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Governor's House.md
-created: 2026-11-21T13:56:44.660Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Governor's House
+created: 2026-12-09T12:36:20.161Z
 modified: 2026-09-26T16:03:09.071Z
 published: 2026-09-26T16:03:09.071Z
 tags:
@@ -26,13 +26,10 @@ marker:
 > **Type:** Office
 
 ## Description
-
 As well as acting as the home for [[Heh Shan-Bao]], this building is also the village's bank and treasury.
 
 ## Goods, Services & Rumours
-
--
+- 
 
 ## Associated NPCs
-
--
+- 

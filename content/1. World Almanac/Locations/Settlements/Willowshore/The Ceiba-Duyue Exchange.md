@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Ceiba-Duyue Exchange.md
-created: 2026-11-21T13:56:44.689Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/The Ceiba-Duyue Exchange
+created: 2026-12-09T12:36:20.175Z
 modified: 2026-09-26T16:03:09.079Z
 published: 2026-09-26T16:03:09.079Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Trade Office
 
 ## Description
-
 When Governor [[Heh Shan-Bao]] took office in [[Willowshore]], he ordered several new warehouses and a trade office to be built here, hoping to expand the town’s industry and connection with the coastal fortress of Karahai. On [[Hu Ban-niang|Granny Hu]]’s advice, Shan-Bao handpicked the local [Kofusachi](https://pathfinderwiki.com/wiki/Kofusachi) priest, [[Kim Gu-won]], to take the post of Exchange Manager. Gu-won reluctantly accepted the job, knowing that with what Granny Hu has on him, he wouldn’t be able to refuse.
 
 ## Goods, Services & Rumours
-
 - Beverages, divine scrolls, foods and spices, fulus, raw mineral, textiles
 
 ## Associated NPCs
-
 - [[Kim Gu-won]]

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Yuri.md
-created: 2026-11-21T13:56:44.765Z
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Yuri
+created: 2026-12-09T12:36:20.213Z
 modified: 2026-09-26T16:03:09.097Z
 published: 2026-09-26T16:03:09.097Z
 tags:
@@ -19,21 +19,19 @@ npc_image:
 > [!info]+ Biographical Data
 > **Status:** Dead
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore.md|Willowshore]]
-> **Ancestry:**
+> **Ancestry:** 
 > **Profession:** Ranger
 > **Faction:** Willowshore Ranger Corps
 
 ## Appearance
-
 (Image)
 
 ## Bio
 
-## Relationship to Party
 
+## Relationship to Party
 - **Attitude:** Neutral
 - **Favours Owed:** None
 
 ## Notes
-
--
+- 

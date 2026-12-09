@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Duyue River.md
-created: 2026-11-21T12:52:22.113Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Duyue River
+created: 2026-12-09T12:36:00.814Z
 modified: 2026-09-21T11:46:40.786Z
 published: 2026-09-21T11:46:40.786Z
 tags:
@@ -17,13 +17,10 @@ marker:
 ---
 
 ## Description
-
 The largest waterway in the region with Willowshore founded on the [[Ceiba River]], one of its tributaries.
 
 ## Points of Interest
-
--
+- 
 
 ## Associated NPCs
-
--
+- 

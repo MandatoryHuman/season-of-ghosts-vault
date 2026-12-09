@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Creatures/Leshy.md
-created: 2026-11-21T12:52:22.055Z
+permalink: /1. World Almanac/Creatures/Leshy
+created: 2026-12-09T12:36:00.756Z
 modified: 2026-09-21T11:46:40.769Z
 published: 2026-09-21T11:46:40.769Z
 tags:
@@ -10,7 +10,7 @@ tags:
 aliases: []
 ---
 
-Unlike other leshies, Tian leshies often spontaneously emerge from the natural vessel they were born in, whether it be a bamboo stalk or a peach fruit, and then dance across the world with traits very similar to humans.
+Unlike other leshies, Tian leshies often spontaneously emerge from the natural vessel they were born in, whether it be a bamboo stalk or a peach fruit, and then dance across the world with traits very similar to humans. 
 
 ![[z_assets/Creatures/Ancestries/Leshy.webp|400]]
 

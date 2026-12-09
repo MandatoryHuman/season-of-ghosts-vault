@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /3. Other Notes/Amaya's Thralls/Thralls/Liumeng.md
-created: 2026-11-21T12:52:22.256Z
+permalink: /3. Other Notes/Amaya's Thralls/Thralls/Liumeng
+created: 2026-12-09T12:36:00.964Z
 modified: 2026-10-18T15:15:24.545Z
 published: 2026-10-18T15:15:24.545Z
 aliases: []

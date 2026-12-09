@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Creatures/Kitsune.md
-created: 2026-11-21T12:52:22.054Z
+permalink: /1. World Almanac/Creatures/Kitsune
+created: 2026-12-09T12:36:00.755Z
 modified: 2026-09-21T11:46:40.769Z
 published: 2026-09-21T11:46:40.769Z
 tags:

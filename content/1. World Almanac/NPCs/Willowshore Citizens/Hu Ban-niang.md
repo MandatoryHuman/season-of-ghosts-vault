@@ -1,9 +1,9 @@
 ---
 publish: true
-permalink: /1. World Almanac/NPCs/Willowshore Citizens/Hu Ban-niang.md
+permalink: /1. World Almanac/NPCs/Willowshore Citizens/Hu Ban-niang
 aliases:
   - Granny Hu
-created: 2026-11-21T13:56:44.731Z
+created: 2026-12-09T12:36:20.195Z
 modified: 2026-09-26T16:03:09.088Z
 published: 2026-09-26T16:03:09.088Z
 tags:
@@ -18,6 +18,7 @@ level:
 npc_image: "[[Granny Hu.webp]]"
 ---
 
+
 > [!info]+ Biographical Data
 > **Status:** Alive
 > **Location:** [[1. World Almanac/Locations/Settlements/Willowshore.md|Willowshore]]
@@ -30,13 +31,10 @@ npc_image: "[[Granny Hu.webp]]"
 ![[z_assets/NPCs/Granny Hu.webp]]
 
 ## Bio
-
 While "Granny" Hu Ban-niang was once the [[Lung Wa]] appointed guard captain, she has been retired for many years now, succeeded by [[Zheng Peng]]. Despite her retirement, Granny Hu still holds significant sway within the town; both by reputation and black mail. It was this pressure she exerted to "convice" [[Kim Gu-won]] to take up his current post as Exchange Manager at [[The Ceiba-Duyue Exchange]].
 
 ## Relationship to Party
-
 - **Attitude:** Neutral
 
 ## Notes
-
--
+- 

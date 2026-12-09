@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Luo and Laws.md
-created: 2026-11-21T13:56:44.670Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Luo and Laws
+created: 2026-12-09T12:36:20.165Z
 modified: 2026-09-26T16:03:09.073Z
 published: 2026-09-26T16:03:09.073Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Law office
 
 ## Description
-
 [[Lung Wa]]’s laws, after being revised time and time again by self-serving rulers, are a bag of contradictions allowing independent lawyers, such as [[Luo Xi Yang]], to make a decent living attempting to make sense of them. Promised by the [[Lumber Lords]] who invited her here that rural life would be less stressful, Xi Yang arrived with only the essential 10-volume Imperial Compendium. Quickly, the lawyer discovered that Willowshore’s legal issues were as complicated, if not more so, than what she’d previously encountered in the city of Sze, and thus her library grew to a size that doubled the one in her former home.
 
 ## Goods, Services & Rumours
-
 - Legal advice
 
 ## Associated NPCs
-
 - [[Luo Xi Yang]]

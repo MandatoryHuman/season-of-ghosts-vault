@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /z_templates/Adventure Site Template.md
-created: 2026-11-21T13:56:45.077Z
+permalink: /z_templates/Adventure Site Template
+created: 2026-12-09T12:36:20.369Z
 modified: 2026-09-21T11:46:40.787Z
 published: 2026-09-21T11:46:40.787Z
 tags:
@@ -17,6 +17,6 @@ status: Unexplored
 
 ## Description
 
-## Objectives & Mysteries
 
--
+## Objectives & Mysteries
+- 

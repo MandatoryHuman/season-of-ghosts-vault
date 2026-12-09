@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Locations/Settlements/Willowshore/Willowshore Dock.md
-created: 2026-11-21T13:56:44.706Z
+permalink: /1. World Almanac/Locations/Settlements/Willowshore/Willowshore Dock
+created: 2026-12-09T12:36:20.183Z
 modified: 2026-09-26T16:03:09.084Z
 published: 2026-09-26T16:03:09.084Z
 tags:
@@ -25,13 +25,10 @@ marker:
 > **Type:** Dock
 
 ## Description
-
 After the construction of the dam, Willowshore’s old dock was blocked off, thus requiring the construction of a new dock at the mouth of the Ceiba River. The new dock is operated and managed by [[Rajul Samudra]], who was hired by [[The Ceiba-Duyue Exchange]] specifically for his boatbuilding skills.
 
 ## Goods, Services & Rumours
-
 - River boat rentals and sales
 
 ## Associated NPCs
-
 - [[Rajul Samudra]]

@@ -1,7 +1,7 @@
 ---
 publish: true
-permalink: /1. World Almanac/Creatures/Kami.md
-created: 2026-11-21T12:52:22.052Z
+permalink: /1. World Almanac/Creatures/Kami
+created: 2026-12-09T12:36:00.753Z
 modified: 2026-09-21T11:46:40.768Z
 published: 2026-09-21T11:46:40.768Z
 tags:
